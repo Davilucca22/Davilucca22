@@ -15,8 +15,7 @@ Bem-vindo ao meu perfil do GitHub! Sou formado em **Análise e Desenvolvimento d
 
 **Frontend**
 
-<img width="50" height="70" alt="image" src="https://github.com/user-attachments/assets/8987744e-2e98-4441-830d-e97aafd43276" />
-<img width="50" height="70" alt="image" src="https://github.com/user-attachments/assets/9f314ec1-028a-414d-9405-a2e463df0526" />
+
 
 <img width="50" height="50" alt="image" src="https://github.com/user-attachments/assets/91d833ac-5cad-4874-8d1b-5af7595007e9" />
 <img width="60" height="50" alt="image" src="https://github.com/user-attachments/assets/1f3acbbe-1a69-4bee-a898-9a16e0c95661" />
@@ -30,6 +29,7 @@ Bem-vindo ao meu perfil do GitHub! Sou formado em **Análise e Desenvolvimento d
 **Banco de Dados**
 
 <img width="70" height="50" alt="image" src="https://github.com/user-attachments/assets/9f52dcb9-1a0f-4fe8-80e7-4e4750ae07ea" />
+<img width="70" height="50" alt="image" src="https://th.bing.com/th/id/OIP.4fzwmnDpXjpqsK25fMwwMgHaGz" />
 
 
 **Power Platform & Microsoft 365**
